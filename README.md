@@ -95,7 +95,7 @@
 如果对你有用，欢迎请我喝杯咖啡，或给项目点个 ⭐ Star。
 
 <p>
-  <a href="https://afdian.com/a/ch6vip">
+  <a href="https://afdian.com/a/ZYSJNB">
     <img alt="Afdian" src="https://img.shields.io/badge/Afdian-Sponsor-946ce6?style=social&logo=afdian">
   </a>
 </p>
